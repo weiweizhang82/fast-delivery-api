@@ -1,0 +1,12 @@
+{
+  "name": "fast-delivery-api",
+  "version": "1.0.0",
+  "description": "Fast Delivery Logistics API",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["logistics", "api", "delivery"],
+  "author": "Fast Delivery Team <ceo-2024@fast-delivery.top>",
+  "license": "MIT"
+}
